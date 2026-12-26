@@ -1,0 +1,20 @@
+import java.util.ArrayList;
+import java.util.List;
+
+class Solution {
+    public List<Integer> toggleLightBulbs(List<Integer> bulbs) {
+        boolean[] on = new boolean[101];      // index 1..100, all off initially
+
+        for (int bulb : bulbs) {
+            on[bulb] = !on[bulb];             // flip the bulb's state
+        }
+
+        List<Integer> result = new ArrayList<>();
+        for (int bulb = 1; bulb <= 100; bulb++) {
+            if (on[bulb]) {
+                result.add(bulb);             // collected in ascending order
+            }
+        }
+        return result;
+    }
+}
