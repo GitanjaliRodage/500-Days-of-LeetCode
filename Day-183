@@ -1,0 +1,46 @@
+
+Code
+Testcase
+Testcase
+Test Result
+Java
+Auto
+
+
+
+
+
+                if ((mask & (1 << i)) != 0) {
+                    continue;
+                }
+
+                // Check whether all prerequisites are processed
+                if ((pre[i] & mask) != pre[i]) {
+                    continue;
+                }
+
+                int newMask = mask | (1 << i);
+
+                long profit = dp[mask] + (long) score[i] * position;
+
+                dp[newMask] = Math.max(dp[newMask], profit);
+            }
+        }
+
+        return dp[total - 1];
+    }
+}
+
+3435363738394041424344454647484950515253
+Saved
+You must run your code first
+All Submissions
+
+Compile Error
+0 / 0 testcases passed
+
+Line 7: error: incompatible types: possible lossy conversion from long to int [in __Driver__.java]
+      int ret = new Solution().maxProfit(param_1, param_2, param_3);
+                                        ^
+ 
+Code
