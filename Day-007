@@ -20,10 +20,11 @@ class Solution {
             tail = curr;
 
             if (curr.next != null) {
-                pq.offer(curr.next);
+                pq.offer(curr.next);.
             }
         }
 
         return dummy.next;
     }
 }
+
